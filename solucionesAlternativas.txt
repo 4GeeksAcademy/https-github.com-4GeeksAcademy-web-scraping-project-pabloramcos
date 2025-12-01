@@ -1,0 +1,8 @@
+#forma alternativa de recuperar las listas de la wikipedia
+df = "" #Variable dodne ira el Dataframe
+#df = pd.read_html(f"<table>{tablas_wikipedia[0]}</table>") forma con read_html
+
+  #Forma resumida de hacer el bucle despues de haber recuperado la lista de la wikipedia
+  #cells = celda.find_all("td")[1:4]
+  #row = [cell.text for cell in cells]
+  #data.append(row)
